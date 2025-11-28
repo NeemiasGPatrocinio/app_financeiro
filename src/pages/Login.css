@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  
+  font-family: "Stack Sans Notch", sans-serif;
+}
+
+body {
+  background-color:brown;
+}
+
+.Corpo h1{
+  align-items: center;
+  text-align: center;     
+  margin: 0 0 16px 0;     
+  font-size: 40px;        
+  font-weight: 700;       
+  margin-bottom:30px;
+}
+
+.Logo{
+    max-width: 100px;
+    display: block;
+}
+
+.Corpo {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+   
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  margin-top: 20px;
+ 
+}
+
+.corpo-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  
+}
+
+.corpo-form label {
+  margin-bottom: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+    
+}
+
+.corpo-form input {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.botoes{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.botao {    
+  font-weight: bold;
+  border-radius: 30px;
+  background-color: rgb(34, 139, 34);
+  font-size: 20px;
+  border: none;
+  color: aliceblue;
+  cursor: pointer;
+  padding: 12px 20px;
+}
+
+.botao:hover {
+  background-color: rgb(50, 205, 50); 
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+.erro {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}

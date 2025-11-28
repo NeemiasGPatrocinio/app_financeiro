@@ -1,0 +1,72 @@
+.cadastro-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.cadastro-container h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.cadastro-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cadastro-container label {
+  text-align: left;
+  font-weight: bold;
+  color: #444;
+}
+
+.cadastro-container input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.cadastro-container input:focus {
+  border-color: #4caf50;
+  outline: none;
+}
+
+.botao-cadastro {
+  background-color: #4caf50; /* verde igual ao botão de criar no perfil */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.botao-cadastro:hover {
+  background-color: #45a049;
+}
+
+.botao-voltar {
+  background-color: #f44336; /* vermelho igual ao botão excluir no perfil */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.botao-voltar:hover {
+  background-color: #d32f2f;
+}

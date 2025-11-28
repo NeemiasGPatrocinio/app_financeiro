@@ -1,0 +1,50 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  
+  font-family: "Stack Sans Notch", sans-serif;
+}
+
+body {
+  background-color: brown;
+}
+
+/* Container centralizado */
+.container {
+  display: flex;
+  flex-direction: column;   /* coloca logo e botão em coluna */
+  align-items: center;      /* centraliza horizontalmente */
+  justify-content: center;  /* centraliza verticalmente */
+  height: 80vh;            /* ocupa a tela inteira */
+}
+
+/* Logo animada */
+.logo {
+  max-width: 700px;
+  animation: flutuar 3s ease-in-out infinite;
+  margin-bottom: -40px; /* espaço entre logo e botão */
+}
+
+/* Botão estilizado */
+.button {
+  border-radius: 30px;
+  background-color: rgb(34, 139, 34);
+  font-size: 20px;
+  border: none;
+  color: aliceblue;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+
+@keyframes flutuar {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+.button:hover {
+  background-color: rgb(50, 205, 50); /* verde mais claro */
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
